@@ -11,7 +11,7 @@
 //   2 - Buscar produto e mostrar o caminho percorrido
 //   3 - Listar todos os codigos em ordem crescente
 //   4 - Mostrar quantos produtos estao cadastrados
-//   0 - Sair
+//   0 - Sair.
 //
 // A estrutura do no e a insercao ja estao prontas. O resto e seu.
 //
